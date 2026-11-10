@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# zero. GITOPS SYNC — caini.prinpreajma.ro
+# zero. GITOPS SYNC, caini.prinpreajma.ro
 # Zero Direct File Copy · Single Source GitOps
 # ==============================================================================
 
@@ -43,3 +43,4 @@ if ssh -o BatchMode=yes -o ConnectTimeout=5 -o StrictHostKeyChecking=no antigrav
 fi
 
 echo "✅ [GitOps Sync] Sincronizare finalizată!"
+

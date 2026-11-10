@@ -13,7 +13,7 @@
 - **Utilitate Istorică:** Câine de pază al turmelor carpatine împotriva marilor prădători (urs, lup, râs).
 - **Temperament:** Liniștit, echilibrat, curaj suveran, devotament extrem față de stăpân.
 - **🐾 Psihologie Canină & Contrast Felin:**  
-  *„O pisică te lasă să crezi că locuiești în casa ei. Mioriticul, în schimb, știe sigur că tot teritoriul din zările Carpaților este proprietatea stăpânului său, iar el este armura vie care garantează acest lucru — deși, dacă îi permiți, se va așeza tacticos pe picioarele tale exact ca o blană de urs de 60 de kilograme.”*
+  *„O pisică te lasă să crezi că locuiești în casa ei. Mioriticul, în schimb, știe sigur că tot teritoriul din zările Carpaților este proprietatea stăpânului său, iar el este armura vie care garantează acest lucru, deși, dacă îi permiți, se va așeza tacticos pe picioarele tale exact ca o blană de urs de 60 de kilograme.”*
 
 ### 2. Ciobănesc Românesc Carpatin
 - **Cod Oficial:** FCI 350 • Grupa 1 (Ciobănești), Secțiunea 1
@@ -249,3 +249,4 @@
 - **Temperament:** Mândrie imperială, silențios, grație aristocratică desăvârșită.
 - **🐾 Psihologie Canină & Contrast Felin:**  
   *„Singurul câine care rivalizează cu pisica în eleganță regală și mister distant. Pășește de parcă ar recita poeme de Pușkin în timp ce traversează covorul din sufragerie.”*
+

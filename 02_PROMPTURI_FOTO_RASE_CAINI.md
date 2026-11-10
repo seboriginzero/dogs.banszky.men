@@ -1,4 +1,4 @@
-# 02 — Ghidul Master de Prompturi Foto Studio Canin 9:16
+# 02, Ghidul Master de Prompturi Foto Studio Canin 9:16
 ## Standard Optic Hasselblad H6D-100c • `zero.` Signature
 ### Domeniu: `https://caini.prinpreajma.ro`
 
@@ -72,3 +72,4 @@ Studio portrait photography of feisty Jack Russell Terrier in prime adulthood, c
 ```text
 Studio portrait photography of aristocratic Greyhound in prime adulthood, aerodynamic chiseled dolichocephalic head, slender swan-like arched neck, rose ears folded softly back, soulful warm dark eyes with gentle deer-like calm, sleek ultra-short brindle coat displaying toned subcutaneous muscle definition, shot on Hasselblad H6D-100c medium format camera with 100mm portrait prime lens at f/4.0 aperture, composition: vertical 9:16 portrait framing, uncropped, head and elegant deep chest with generous headroom, centered composition, lighting: dramatic refined sculptured studio lighting, diffused key light at 45 degrees, soft fill, razor-sharp rim light highlighting the athletic neck curves, crystal-clear sharp catchlight in both pupils, coat texture: ultra-realistic short satin coat with visible muscle striations underneath, delicate black leather nose, zero plastic smoothing, zero artificial airbrushing, expression: serene royal poise, quiet gentle grace, racing god at rest, background: textured fine art museum canvas backdrop in deep basalt charcoal, 8k resolution, raw color fidelity.
 ```
+
