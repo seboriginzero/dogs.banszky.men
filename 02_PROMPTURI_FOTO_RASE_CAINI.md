@@ -1,6 +1,6 @@
 # 02, Ghidul Master de Prompturi Foto Studio Canin 9:16
 ## Standard Optic Hasselblad H6D-100c • `zero.` Signature
-### Domeniu: `https://caini.prinpreajma.ro`
+### Domeniu: `https://dogs.banszky.men`
 
 ---
 

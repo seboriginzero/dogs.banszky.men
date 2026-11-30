@@ -1,6 +1,6 @@
 # 🐕 Atlasul Canin al Terrei • Nomenclatorul Oficial al Raselor Verificate
 ## Document de Referință Științifică FCI & AKC • `zero.` Signature
-### Domeniu: `https://caini.prinpreajma.ro`
+### Domeniu: `https://dogs.banszky.men`
 
 ---
 

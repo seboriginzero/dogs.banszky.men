@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ==============================================================================
-# zero. GITOPS SYNC, caini.prinpreajma.ro
+# zero. GITOPS SYNC — dogs.banszky.men (VM1 tenant: caini · port 3085)
 # Zero Direct File Copy · Single Source GitOps
 # ==============================================================================
 
@@ -10,17 +10,17 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO_DIR"
 
 echo "=================================================================="
-echo "🐕 [GitOps Sync] Inițiere sincronizare pentru caini.prinpreajma.ro"
+echo "🐕 [GitOps Sync] Inițiere sincronizare pentru dogs.banszky.men"
 echo "=================================================================="
 
-for req_file in "index.html" "sitemap.xml" "robots.txt"; do
+for req_file in "index.html" "robots.txt"; do
     if [[ ! -f "$req_file" ]]; then
         echo "❌ [EROARE CRITICĂ] Fișierul obligatoriu '$req_file' lipsește!"
         exit 1
     fi
 done
 
-COMMIT_MSG="${1:-feat(caini): initialize caini.prinpreajma.ro foundation}"
+COMMIT_MSG="${1:-chore(gitops): sync dogs.banszky.men release}"
 
 git add -A
 if ! git diff --cached --quiet; then
